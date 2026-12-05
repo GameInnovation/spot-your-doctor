@@ -4,11 +4,11 @@ A responsive healthcare landing page designed to introduce a digital platform th
 
 ## Original Development
 
-This project was originally designed and developed entirely by hand, without AI-assisted coding tools.
+I originally designed and developed this project from scratch, without AI-assisted coding tools.
 
-All layouts, responsive styling, animations and JavaScript interactions were handcrafted from scratch.
+I handcrafted all layouts, responsive styling, animations and JavaScript interactions.
 
-The project was later restored and prepared for public portfolio presentation in 2026, with AI-generated replacement imagery.
+In 2026, I restored the project for my portfolio, using AI-generated replacement imagery.
 
 ## Live Demo
 
