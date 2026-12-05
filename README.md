@@ -2,6 +2,10 @@
 
 A responsive healthcare landing page designed to introduce a digital platform that connects patients with healthcare professionals and simplifies the medical appointment experience.
 
+## Live Demo
+
+[Visit Spot Your Doctor](https://gameinnovation.github.io/spot-your-doctor/)
+
 ## Overview
 
 Spot Your Doctor is a front-end web development project that explores the design and user experience of an online healthcare platform.
