@@ -2,6 +2,14 @@
 
 A responsive healthcare landing page designed to introduce a digital platform that connects patients with healthcare professionals and simplifies the medical appointment experience.
 
+## Original Development
+
+This project was originally designed and developed entirely by hand, without AI-assisted coding tools.
+
+All layouts, responsive styling, animations and JavaScript interactions were handcrafted from scratch.
+
+The project was later restored and prepared for public portfolio presentation in 2026, with AI-generated replacement imagery.
+
 ## Live Demo
 
 [Visit Spot Your Doctor](https://gameinnovation.github.io/spot-your-doctor/)
