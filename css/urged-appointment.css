@@ -1,0 +1,234 @@
+.urged-appointment {
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  padding-bottom: 12.8rem;
+}
+
+.project-map-box-1 {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #dbdfea;
+
+  padding-top: 12.8rem;
+  padding-bottom: 12.8rem;
+}
+
+.project-texts-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 75%;
+  max-width: 50rem;
+  background-color: #dbdfea;
+  padding: 3.2rem 8rem 3.2rem 6.4rem;
+  /* box-shadow: rgba(0, 0, 0, 0.192) 0px 2px 10px; */
+}
+
+.project-text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 0 12.8rem 0 12.8rem;
+  border-radius: 9px;
+}
+
+.project-tertiary-text {
+  margin-bottom: 3.2rem;
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 3.2rem;
+  margin-top: 0.5rem;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -0.5px;
+}
+
+.project-text {
+  color: #121212;
+  line-height: 24px;
+  text-align: left;
+  padding: 0rem 0rem 1.2rem 0rem;
+  font-size: 1.8rem;
+  line-height: 24px;
+}
+
+.fst-text {
+  padding-bottom: 2.4rem;
+}
+
+.project-map-box-2 {
+  position: relative;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.central-icon-doctor-phones {
+  font-size: 6.4rem;
+  color: #e7e5e5;
+  line-height: 1.2;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  transform: translate(50%, 50%);
+  top: 19rem;
+  left: 0rem;
+  gap: 2rem;
+  z-index: 80;
+}
+
+.central-icon-text-phones {
+  letter-spacing: -0.5px;
+  font-weight: 900;
+  font-size: 3.6rem;
+  font-size: 6.4rem;
+  color: #333;
+  color: #b8b8b8;
+  color: #e7e5e5;
+  line-height: 1.2;
+}
+
+.margin-left-phones {
+  margin-left: 9.6rem;
+}
+
+.urgent-header {
+  align-self: left;
+}
+
+.project-map-img-box-1 {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-image: linear-gradient(rgba(7, 7, 7, 0.7), rgba(7, 7, 7, 0)),
+    url("../img/doctor-phone-1.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.project-map-img-box-2 {
+  transform: scale(1.05);
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-image: linear-gradient(rgba(7, 7, 7, 0.7), rgba(7, 7, 7, 0)),
+    url("../img/doctor-phone-2.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.project-map-img-boχ-3 {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-image: linear-gradient(rgba(7, 7, 7, 0.7), rgba(7, 7, 7, 0)),
+    url("../img/doctor-phone-3.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.project-map-img-box-4 {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-image: linear-gradient(rgba(7, 7, 7, 0.7), rgba(7, 7, 7, 0)),
+    url("../img/doctor-phone-4.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.project-cta-form select,
+.urgend-area-box input {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  color: inherit;
+  border: none;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  color: #aaa;
+}
+
+.urgend-area-box {
+  display: flex;
+  gap: 1.6rem;
+  width: 100%;
+}
+
+.urgend-area-box select,
+.urgend-area-box input {
+  width: 50%;
+  color: #aaa;
+  background-color: aliceblue;
+}
+
+.urgend-area-box input::placeholder {
+  color: #aaa;
+  background-color: aliceblue;
+}
+
+.urged-specialty {
+  margin-bottom: 1.2rem;
+  background-color: aliceblue;
+}
+
+.urged-area {
+  color: #aaa;
+  background-color: aliceblue;
+}
+
+.project-cta-form *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(253, 242, 233, 0.5);
+}
+
+.project-cta-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.urgent-appointment-btn,
+.urgent-appointment-btn:link,
+.urgent-appointment-btn:visited {
+  display: inline-block;
+  margin-top: 6.4rem;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 3.2rem;
+  border-radius: 2px;
+  background-color: #e51846;
+  color: #fdf2e9;
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  transition: all 0.2s;
+  width: 50%;
+  align-self: flex-end;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.urgent-appointment-btn:hover,
+.urgent-appointment-btn:active {
+  color: #fdf2e9;
+  background-color: #2f9e44;
+}

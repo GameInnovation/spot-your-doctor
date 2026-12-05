@@ -1,0 +1,216 @@
+/******************************************/
+/*SECTION ARTICLES*/
+/******************************************/
+
+.section-articles {
+  padding-top: 9.6rem;
+  z-index: -1;
+  /* border-top-left-radius: 200% 80%;
+  border-top-right-radius: 200% 80%; */
+  /* height: 500rem; */
+  background-color: #fff;
+
+  /* height: 500rem; */
+  background-color: #add6ad;
+  background-color: #b3d8eb;
+
+  background-color: #cae4f1;
+  background-color: #e8edef;
+}
+
+.container {
+  position: relative;
+}
+
+.articles-box {
+  /* height: 50rem; */
+  /* background-color: red; */
+  position: relative;
+}
+
+.article-box {
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.07);
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+
+  /* background-color: aliceblue; */
+}
+
+.cevron-right,
+.cevron-left {
+  position: absolute;
+  width: 4.8rem;
+  height: 4.8rem;
+  z-index: 1;
+  background-color: #ffffff;
+  border-radius: 50%;
+  stroke: #555;
+  transition: all 0.3s;
+}
+
+.cevron-right:hover,
+.cevron-left:hover {
+  width: 6.4rem;
+  height: 6.4rem;
+}
+
+.cevron-left {
+  left: 0%;
+  transform: translate(-75%, 0%);
+}
+
+.cevron-right {
+  right: 0%;
+  transform: translate(75%, 0%);
+}
+
+.heading-secondary {
+  margin-bottom: 4.8rem !important;
+  font-size: 3.6rem !important;
+
+  /* font-family: Muli; */
+
+  font-weight: 900 !important;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.43px;
+  color: #101820;
+}
+
+.heading-tertiary {
+  font-size: 2.4rem !important;
+  margin-bottom: 0rem !important;
+  margin-top: 0rem !important;
+}
+
+.rest-of-title {
+  display: none;
+}
+
+.rest-of-text {
+  display: none;
+}
+
+.article-img {
+  margin-bottom: 3.2rem !important;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.article-title-box,
+.article-text-box {
+  padding: 0rem 1.2rem 1.2rem 1.2rem;
+  /* text-align: center; */
+}
+
+.article-link {
+  margin-top: 2.4rem;
+  text-align: center;
+  color: #007cba;
+}
+
+.article-link .read-more:link,
+.article-link .read-more:visited {
+  color: #007cba;
+  padding-bottom: 2px;
+  display: inline-block;
+  text-decoration: none;
+  /* text-transform: uppercase; */
+  /* color: #333; */
+  font-size: 1.8rem;
+  transition: all 0.1s;
+
+  /* padding: 0.2rem; */
+  border-bottom: 1px solid transparent;
+}
+
+.article-link .read-more:hover,
+.article-link .read-more:active {
+  color: red;
+  border-bottom: 1px solid currentColor;
+}
+
+/* More Articles Button */
+
+.more-articles {
+}
+
+.more-articles-link:link,
+.more-articles-link:visited {
+  padding: 1.2rem 2.4rem;
+  border-radius: 4px;
+  /* color: #fff; */
+  /* background-color: #66b0d6; */
+  background-color: #00c1d5;
+
+  display: inline-block;
+  text-decoration: none;
+  /* text-transform: uppercase; */
+  color: #fff;
+  font-size: 1.8rem;
+  transition: all 0.1s;
+
+  /* padding: 0.2rem; */
+  border-bottom: 1px solid transparent;
+}
+
+.more-articles:hover,
+.more-articles:active {
+  color: #ffffff;
+  /* background-color: #007cba; */
+  /* color: #007cba; */
+}
+
+.more-articles.more-articles-link {
+  position: absolute;
+  bottom: -15%;
+}
+
+/* .main-nav-link.nav-join:link, */
+/* .main-nav-link.nav-join:visited { */
+/* padding: 1.2rem 2.4rem; */
+/* border-radius: 1px; */
+/* color: #fff; */
+/* background-color: #66b0d6; */
+/* } */
+
+/* .main-nav-link.nav-join:hover,
+.main-nav-link.nav-join:active {
+  color: #fff;
+  background-color: #007cba;
+} */
+
+/* .main-nav-link:link,
+.main-nav-link:visited {
+  display: inline-block;
+  text-decoration: none; */
+/* text-transform: uppercase; */
+/* color: #333;
+  font-size: 1.8rem;
+  transition: all 0.3s;
+
+  padding: 0.2rem;
+  border-bottom: 1px solid transparent;
+}
+
+.main-nav-link:hover,
+.main-nav-link:active {
+  color: #007cba;
+} */
+
+/* btn */
+
+/***************************************/
+/* ΔΕΝ ΞΕΡΩ */
+/***************************************/
+
+.δεν-ξερω {
+  height: 50rem;
+  z-index: -1;
+  position: relative;
+  padding: 9.6rem 0 4.8rem 0;
+  /* background-color: #e0eff7; */
+  /* background-color: #e8edef; */
+}

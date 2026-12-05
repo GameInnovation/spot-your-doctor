@@ -1,0 +1,208 @@
+.patient-sign-in {
+  display: grid;
+  grid-template-columns: 40fr 60fr;
+  padding-top: 12.8rem;
+  padding-bottom: 12.8rem;
+}
+
+.patient-sign-in-box-2 {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.pcta-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dbdfea;
+  padding-top: 12.8rem;
+  padding-bottom: 12.8rem;
+}
+
+.pcta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 75%;
+  max-width: 50rem;
+  background-color: #dbdfea;
+  padding: 3.2rem 8rem 3.2rem 6.4rem;
+}
+
+.pcta *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(253, 242, 233, 0.5);
+}
+
+.heading-patient {
+  padding: 0rem 0rem 0 0rem;
+  font-weight: 900;
+  font-size: 3.6rem;
+  color: #333;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 4.8rem;
+  text-align: left;
+}
+
+.patient-text {
+  color: #121212;
+  line-height: 24px;
+  text-align: left;
+  padding: 0rem 0rem 3.2rem 0rem;
+  font-size: 1.6rem;
+  line-height: 24px;
+}
+
+.patient-cta-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* .patient-cta-form div:nth-child(1) */
+.patient-email {
+  margin-bottom: 6.4rem;
+}
+
+.patient-cta-form input,
+.patient-cta-form select {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  color: inherit;
+  border: none;
+
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.patient-cta-form input::placeholder {
+  color: #aaa;
+  width: 90%;
+}
+
+.patient-sign-in-box-1 {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doctor {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  transform: translate(50%, 50%);
+
+  top: 5rem;
+  left: -5rem;
+  gap: 2rem;
+
+  letter-spacing: -0.5px;
+  font-weight: 900;
+  font-size: 3.6rem;
+  font-size: 6.4rem;
+  color: #333;
+  color: #e7e5e5;
+  line-height: 1.2;
+}
+
+.central-icon-text {
+  letter-spacing: -0.5px;
+  font-weight: 900;
+  font-size: 3.6rem;
+  font-size: 6.4rem;
+  color: #333;
+  color: #e7e5e5;
+  line-height: 1.2;
+}
+
+.t2 {
+  --animate-duration: 1.5s;
+}
+
+.margin-left {
+  margin-left: 3.2rem;
+}
+
+.patient-sign-in-img-box-1,
+.patient-sign-in-img-box-2,
+.patient-sign-in-img-box-3,
+.patient-sign-in-img-box-4 {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-size: cover;
+  background-position: top;
+  overflow: hidden;
+}
+
+.patient-sign-in-img-box-1 {
+  background-image: linear-gradient(
+      /* to left top, */ rgba(7, 7, 7, 0.76),
+      rgba(7, 7, 7, 0)
+    ),
+    url("../img/medicaloffice-transformed.jpg");
+}
+
+.patient-sign-in-img-box-2 {
+  background-image: linear-gradient(
+      /* to right top, */ rgba(7, 7, 7, 0.76),
+      rgba(7, 7, 7, 0)
+    ),
+    url("../img/dentist-office.jpg");
+  z-index: -8;
+}
+
+.patient-sign-in-img-box-3 {
+  z-index: -8;
+  background-image: linear-gradient(
+      /* to left bottom, */ rgba(7, 7, 7, 0.76),
+      rgba(7, 7, 7, 0)
+    ),
+    url("../img/Clinic-t.jpg");
+}
+
+.patient-sign-in-img-box-4 {
+  transform: scale(1.05);
+  background-image: linear-gradient(
+      /* to right bottom, */ rgba(7, 7, 7, 0.76),
+      rgba(7, 7, 7, 0)
+    ),
+    url("../img/vet-cleaned.jpg");
+}
+
+.create-account-btn,
+.create-account-btn:link,
+.create-account-btn:visited {
+  display: inline-block;
+
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 0rem 1.6rem 0rem;
+  border-radius: 2px;
+  background-color: #e51846;
+  color: #f1f4f5;
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  transition: all 0.2s;
+  width: 50%;
+  align-self: flex-end;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.create-account-btn:hover,
+.create-account-btn:active {
+  color: #f1f4f5;
+  background-color: #2f9e44;
+}

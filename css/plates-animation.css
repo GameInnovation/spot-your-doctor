@@ -1,0 +1,148 @@
+.pre_animate-blue {
+  position: absolute;
+  bottom: 45%;
+  width: 45%;
+  height: 25rem;
+
+  margin-left: 3.2rem;
+  /* background-color: rgba(255, 255, 0, 0.212); */
+  /* background-color: #3333ff3b; */
+  /* background-color: #e6e6e656; */
+  background-color: #b8b8b83f;
+  background-color: rgba(0, 0, 0, 0.247);
+  border-radius: 4px;
+  animation-name: pre-animation;
+  /* animation-name: none; */
+  animation-duration: 0.7s;
+  opacity: 0;
+}
+
+.blue-frame {
+  /* background-color: rgba(255, 255, 0, 0.212); */
+  /* background-color: #3333ff33; */
+  /* background-color: #e6e6e656; */
+  background-color: #b8b8b83f;
+  background-color: rgba(0, 0, 0, 0.247);
+  position: absolute;
+  bottom: 45%;
+  width: 45%;
+  height: 25rem;
+  margin-left: 3.2rem;
+  border-radius: 4px;
+  opacity: 0;
+  animation-name: meta_animation;
+  animation-delay: 0.7s;
+  animation-duration: 1.4s;
+}
+
+@keyframes pre-animation {
+  from {
+    opacity: 1;
+    left: 50%;
+    bottom: 35%;
+  }
+  to {
+    opacity: 1;
+    left: 0%;
+    bottom: 35%;
+  }
+}
+
+@keyframes meta_animation {
+  from {
+    opacity: 1;
+    left: 0%;
+    bottom: 35%;
+    /* background-color: rgba(255, 255, 0, 0.212); */
+    /* background-color: #3333ff38; */
+    /* background-color: #e6e6e656; */
+    background-color: #b8b8b83f;
+    background-color: rgba(0, 0, 0, 0.247);
+  }
+  to {
+    opacity: 1;
+    left: 0%;
+    bottom: 45%;
+    /* background-color: rgba(255, 255, 0, 0.212); */
+    /* background-color: #3333ff38; */
+    /* background-color: #e6e6e656; */
+    background-color: #b8b8b83f;
+    background-color: rgba(0, 0, 0, 0.247);
+  }
+}
+
+.black-frame {
+  background-color: rgba(0, 0, 0, 0.247);
+  position: absolute;
+  bottom: 45%;
+  width: 45%;
+  height: 25rem;
+  margin-left: 3.2rem;
+  border-radius: 4px;
+  opacity: 0;
+  animation-name: meta_animation-black;
+  animation-delay: 0.7s;
+  animation-duration: 1.4s;
+  border-radius: 4px;
+}
+
+.pre_animate-black {
+  position: absolute;
+  bottom: 55%;
+  width: 45%;
+
+  height: 25rem;
+
+  margin-left: 3.2rem;
+  background-color: rgba(0, 0, 0, 0.247);
+  border-radius: 4px;
+  animation-name: pre-animation-black;
+  animation-duration: 0.7s;
+  opacity: 0;
+}
+
+@keyframes pre-animation-black {
+  from {
+    opacity: 1;
+    right: 100%;
+    left: -50%;
+    bottom: 55%;
+  }
+  to {
+    opacity: 1;
+    right: 52.55%;
+    left: 0%;
+
+    bottom: 55%;
+  }
+}
+
+@keyframes meta_animation-black {
+  from {
+    opacity: 1;
+    right: 52.55%;
+    left: 0%;
+    bottom: 55%;
+    background-color: rgba(0, 0, 0, 0.247);
+  }
+  to {
+    opacity: 1;
+    right: 52.55%;
+    left: 0%;
+
+    bottom: 45%;
+    background-color: rgba(0, 0, 0, 0.247);
+  }
+}
+
+.opacity_1 {
+  opacity: 1;
+}
+
+.opacity_0 {
+  opacity: 0;
+}
+
+.visibility_hidden {
+  visibility: hidden;
+}

@@ -1,0 +1,1298 @@
+/* rem and em do NOT depend on html font-size in media queries! 
+Instead, 1rem = 1em = 16px */
+
+/* rem has some bugs in media queries, so we use em instead rem */
+
+/******************************************/
+/* BELOW  1344px (Smaller desktops) */
+/******************************************/
+
+/* MIN 1656 px width */
+@media (min-width: 103.5em) {
+  .container {
+    max-width: 160rem;
+  }
+  .articles-box {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .central-icon.doctor {
+    left: 25rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 27.5rem;
+    top: 17.5rem;
+  }
+}
+
+/*2275*/
+@media (max-width: 142.1875em) {
+  .central-icon.doctor {
+    left: 16rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 27.5rem;
+    top: 17.5rem;
+  }
+}
+
+/*2220*/
+@media (max-width: 138.75em) {
+  .central-icon-doctor-phones {
+    left: 16.5rem;
+    top: 17.5rem;
+  }
+}
+
+/*1840*/
+@media (max-width: 115em) {
+  .central-icon.doctor {
+    left: 10rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 12.5rem;
+    top: 17.5rem;
+  }
+}
+
+/*1656*/
+@media (max-width: 103.5em) {
+  .visible {
+    display: none;
+  }
+
+  .central-icon-doctor-phones {
+    left: 8.5rem;
+    top: 17.5rem;
+  }
+
+  .central-icon.doctor {
+    left: -4rem;
+  }
+}
+
+/*1540*/
+@media (max-width: 96.25em) {
+  .central-icon-doctor-phones {
+    left: 4.5rem;
+    top: 17.5rem;
+  }
+
+  .central-icon.doctor {
+    left: -7rem;
+  }
+
+  .heading-patient {
+    font-size: 3rem;
+  }
+
+  .project-text.fst-text,
+  .project-text {
+    font-size: 1.6rem;
+  }
+}
+
+/* 1450 px*/
+@media (max-width: 90.625em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .articles-heading-secontary {
+    font-size: 3rem;
+  }
+
+  .heading-primary {
+    /* font-size: 2.6rem; */
+    font-size: 3.6rem;
+  }
+
+  .heading-secondary {
+    font-size: 2.2rem !important;
+  }
+
+  .step-title {
+    font-size: 2rem;
+  }
+
+  .hr {
+    width: 15rem;
+  }
+
+  .step-text,
+  .patient-text,
+  .project-text,
+  .project-text.fst-text {
+    font-size: 1.9rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 7.5rem;
+    top: 19.5rem;
+  }
+
+  .central-icon-text-phones,
+  .central-icon-text {
+    /* top: 59rem; */
+    font-size: 6.4rem;
+  }
+
+  .heading-patient,
+  .project-tertiary-text.urgent-header,
+  .vet-header {
+    font-size: 2.6rem;
+  }
+
+  /* .project-text, */
+  .vet-tertiary-text {
+    font-size: 1.4rem;
+  }
+
+  #patient-email {
+    font-size: 1.6rem;
+  }
+
+  #Choose-an-urged-Specialty,
+  #Choose-an-urged-Area,
+  #Postal-Code,
+  #Choose-a-vet-Area,
+  #Choose-a-vet-Specialty {
+    font-size: 1.6rem;
+  }
+
+  .create-account-btn,
+  .urgent-appointment-btn {
+    font-size: 1.8rem;
+  }
+
+  .urgent-appointment-btn,
+  .create-account-btn,
+  .find-vet-btn {
+    font-size: 1.4rem;
+  }
+
+  .vet-text {
+    font-size: 3rem;
+  }
+
+  .heading-secondary.heading-application {
+    align-self: flex-start;
+  }
+
+  /* .find-vet-btn, */
+  .urgent-appointment-btn,
+  .create-account-btn {
+    font-size: 1.9rem;
+  }
+
+  .vet-tertiary-text {
+    font-size: 1.8rem;
+  }
+
+  .cta-text,
+  .cta-text-2 {
+    font-size: 1.9rem;
+  }
+
+  .central-icon.doctor {
+    left: 0rem;
+    top: 8rem;
+  }
+}
+
+/*1424*/
+@media (max-width: 89em) {
+  .step-img {
+    width: 100%;
+  }
+}
+
+/* ANIMATION */
+/* > 1410 px width */
+@media (min-width: 88.125em) {
+  .black-frame {
+    bottom: 40%;
+  }
+  .blue-frame {
+    bottom: 40%;
+  }
+
+  /* Blue Frame */
+
+  @keyframes pre-animation {
+    from {
+      opacity: 1;
+      left: 50%;
+      bottom: 30%;
+    }
+    to {
+      opacity: 1;
+      left: 0%;
+      bottom: 30%;
+    }
+  }
+
+  @keyframes meta_animation {
+    from {
+      opacity: 1;
+      left: 0%;
+      bottom: 30%;
+      /* background-color: rgba(255, 255, 0, 0.205); */
+      /* background-color: #3333ff38; */
+      background-color: #b8b8b83f;
+      background-color: rgba(0, 0, 0, 0.247);
+    }
+    to {
+      opacity: 1;
+      left: 0%;
+      bottom: 40%;
+      /* background-color: rgba(255, 255, 0, 0.219); */
+      /* background-color: #3333ff38; */
+      background-color: #b8b8b83f;
+      background-color: rgba(0, 0, 0, 0.247);
+    }
+  }
+
+  /* Black Frame */
+
+  @keyframes pre-animation-black {
+    from {
+      opacity: 1;
+      /* right: 100%; */
+      left: -50%;
+      bottom: 50%;
+    }
+    to {
+      opacity: 1;
+      /* right: 52.55%; */
+      left: 0%;
+      bottom: 50%;
+    }
+  }
+
+  @keyframes meta_animation-black {
+    from {
+      opacity: 1;
+      /* right: 52.55%; */
+      left: 0%;
+      bottom: 50%;
+      background-color: rgba(0, 0, 0, 0.247);
+    }
+    to {
+      opacity: 1;
+      /* right: 52.55%; */
+      left: 0%;
+
+      bottom: 40%;
+      background-color: rgba(0, 0, 0, 0.247);
+    }
+  }
+}
+
+/*1408*/
+@media (max-width: 88em) {
+  .hero-text-box {
+    width: 100%;
+  }
+  .hero .heading-primary {
+    margin-right: 0;
+    /* width: 100%; */
+    /* align-self: flex-end; */
+    align-self: end;
+  }
+  .hero-text-box .hero-form-finding-doctors {
+    margin-right: 0;
+    display: grid;
+    column-gap: 3.2rem;
+    row-gap: 2.4rem;
+    grid-template-columns: 1fr 1fr;
+    width: 50%;
+  }
+  .input-TK {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .input-TK,
+  .choose-insurance,
+  .choose-city,
+  .choose-specialty {
+    width: 100%;
+  }
+
+  .central-icon.doctor {
+    left: -4rem;
+    top: 8rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 7.5rem;
+    top: 19.5rem;
+  }
+}
+
+/*1370*/
+@media (max-width: 85.625em) {
+  .central-icon-doctor-phones {
+    left: 3.5rem;
+    top: 19.5rem;
+  }
+}
+
+/************************************************/
+/*1264*/
+@media (max-width: 79.375em) {
+  .find-vet-btn {
+    width: 100%;
+  }
+
+  #Choose-a-vet-Area,
+  #Choose-a-vet-Specialty {
+    font-size: 1.2rem;
+  }
+
+  .urgent-appointment-btn {
+    width: 100%;
+  }
+
+  .central-icon.doctor {
+    left: -5rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: 1.5rem;
+    top: 19.5rem;
+  }
+}
+
+/*1250*/
+@media (max-width: 78.125em) {
+  .heading-primary {
+    font-size: 3rem;
+  }
+  .central-icon.doctor {
+    left: -6rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: -0.5rem;
+    top: 19.5rem;
+  }
+}
+
+/*1210*/
+@media (max-width: 75.625em) {
+  .vet-form {
+    width: 150%;
+  }
+  .central-icon-doctor-phones {
+    left: -2.5rem;
+    top: 19.5rem;
+  }
+}
+
+/*1170*/
+@media (max-width: 73.125em) {
+  .nav-articles-list .article-nav-link {
+    font-size: 1.6rem;
+  }
+
+  .central-icon.doctor {
+    left: -8rem;
+  }
+}
+
+/*1116*/
+@media (max-width: 69.75em) {
+  .patient-sign-in-img-box-1,
+  .project-map-img-boχ-3 {
+    display: none;
+  }
+
+  .create-account-btn,
+  .urgent-appointment-btn {
+    width: 100%;
+  }
+
+  .heading-patient,
+  .project-tertiary-text.urgent-header {
+    font-size: 2.4rem;
+  }
+
+  .patient-sign-in,
+  .urged-appointment {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .central-icon.doctor {
+    left: -18rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: -6.5rem;
+    /* top: 19.5rem; */
+  }
+}
+
+/*1086*/
+@media (max-width: 67.925em) {
+  .central-icon.doctor {
+    left: -19rem;
+    /* top: 27rem; */
+  }
+
+  .central-icon-doctor-phones {
+    left: -8.5rem;
+    /* top: 19.5rem; */
+  }
+
+  .vet-text {
+    font-size: 2.4rem;
+  }
+
+  .central-icon {
+    margin-top: 0rem;
+  }
+
+  .vet-box-1,
+  .vet-box-2 {
+    padding-top: 12.8rem;
+    padding-bottom: 12.8rem;
+  }
+
+  .application-text {
+    padding: 0 2.4rem 3.2rem 0;
+  }
+}
+
+/*1071*/
+@media (max-width: 66.9375em) {
+  .step-title {
+    font-size: 1.8rem;
+  }
+
+  .step-text {
+    font-size: 1.4rem;
+  }
+
+  .urgend-area-box {
+    flex-direction: column;
+  }
+
+  #Choose-an-urged-Area,
+  #Postal-Code {
+    width: 100%;
+  }
+
+  .grid.grid--footer {
+    /* display: grid; */
+    grid-template-columns: 1fr;
+    column-gap: 4.8rem;
+    row-gap: 6.4rem;
+  }
+
+  .grid.grid--2--cols:nth-child(2) .address-col {
+    padding-left: 6.4rem;
+  }
+
+  .grid.grid--2--cols:nth-child(1) .address-col {
+    padding-right: 24.6rem;
+  }
+}
+
+/*1058*/
+@media (max-width: 66.125em) {
+  .nav-articles-list .article-nav-link {
+    font-size: 1.2rem;
+  }
+
+  .project-texts-box .project-text:nth-last-child(2) {
+    display: none;
+  }
+
+  .central-icon-doctor-phones {
+    left: -8.5rem;
+    /* top: 19.5rem; */
+  }
+}
+
+/*1004.8*/
+@media (max-width: 62.8em) {
+  .vet-form-box-2 {
+    padding: 0;
+  }
+  .vet-form {
+    width: 75%;
+  }
+
+  .central-icon-doctor-phones {
+    left: -10.5rem;
+    /* top: 19.5rem; */
+  }
+}
+
+/*970*/
+@media (max-width: 60.625em) {
+  .central-icon.doctor {
+    left: -21rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: -12.5rem;
+    /* top: 19.5rem; */
+  }
+}
+
+/*944*/
+@media (max-width: 59em) {
+  html {
+    font-size: 50%;
+  }
+
+  .step-text,
+  .patient-text {
+    font-size: 1.8rem;
+  }
+
+  .btn-mobile-nav {
+    display: block;
+    z-index: 100001;
+    background-color: rgba(255, 255, 255, 0);
+  }
+
+  .main-nav {
+    /* background-color: rgb(255, 255, 255, 0.97); */
+    background-color: rgb(255, 255, 255, 0.6);
+    backdrop-filter: blur(7.5px);
+    -webkit-backdrop-filter: blur(7.5px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    transform: translateX(100%);
+    transition: all 0.5s ease-in;
+
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Hide The navigation */
+    /*Allows NO transitions at all*/
+    /* display: none; */
+
+    /* 1) Hide the element  visualy */
+    opacity: 0;
+
+    /* 2) Make it unaccessible to mouse and keyboard */
+    pointer-events: none;
+
+    /* 3) Hide it fron screen readers */
+    visibility: hidden;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+
+    transform: translateX(0);
+  }
+
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name="menu-outline"] {
+    display: none;
+  }
+
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.6rem;
+  }
+
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    font-size: 3rem;
+  }
+
+  .central-icon.doctor {
+    left: -18rem;
+  }
+
+  .central-icon-doctor-phones {
+    left: -10.5rem;
+    /* top: 19.5rem; */
+  }
+}
+
+/*911 px*/
+@media (max-width: 56.9em) {
+  .how-it-work {
+    grid-template-columns: 1fr;
+  }
+
+  .step-title {
+    font-size: 3rem;
+  }
+  .step-text {
+    font-size: 2.4rem;
+  }
+
+  .z-index-max {
+    font-size: 2.4rem;
+  }
+  .patient-sign-in-img-box-4 {
+    display: none;
+  }
+
+  .patient-sign-in-img-box-3 {
+    transform: scale(1.025);
+    z-index: 1;
+  }
+
+  .patient-sign-in-img-box-2 {
+    z-index: -500;
+  }
+
+  .project-map-img-box-4 {
+    display: none;
+  }
+
+  .central-icon-doctor-phones {
+    margin-top: -2.5rem;
+  }
+
+  .project-map-img-box-2 {
+    transform: scale(1.025);
+  }
+
+  .project-tertiary-text {
+    font-size: 2.4rem !important;
+  }
+
+  .project-text {
+    font-size: 1.6rem !important;
+  }
+  .central-icon {
+    margin-top: -7.5rem;
+  }
+
+  .vet-form {
+    width: 175%;
+  }
+
+  .footer-link.terms-link.address.contacts.privacy-policy {
+    font-size: 2.2rem;
+  }
+
+  .how-it-work .step-box {
+    padding-right: 30rem;
+    padding-left: 30rem;
+  }
+
+  .how-it-work {
+    row-gap: 2rem;
+  }
+
+  .vet-form {
+    width: 75%;
+  }
+
+  .grid.grid--2--cols:nth-child(1) .address-col {
+    padding-right: 0rem;
+  }
+
+  .central-icon.doctor {
+    top: 16.5rem;
+    left: -20rem;
+    z-index: 9999;
+  }
+}
+
+/*846*/
+@media (max-width: 52.9em) {
+  .project-map-img-box-2 {
+    display: none;
+  }
+  .urged-appointment {
+    grid-template-columns: 0.5fr 1.5fr;
+  }
+  .central-icon-doctor-phones {
+    display: none;
+  }
+  .patient-sign-in-img-box-2 {
+    display: none;
+  }
+  .central-icon {
+    display: none;
+  }
+  .patient-sign-in {
+    grid-template-columns: 1.5fr 0.5fr;
+  }
+  .patient-sign-in-img-box-3 {
+    transform: scale(1);
+  }
+
+  .how-it-work .step-box:last-child {
+    padding-right: 25rem;
+    padding-left: 25rem;
+  }
+
+  .vet-form {
+    width: 100%;
+  }
+
+  .vet-box-1 {
+    padding: 2rem;
+  }
+
+  .vet-form-box-2 {
+    padding-right: 5rem;
+    padding-left: 5rem;
+  }
+
+  .cta.grid.grid--2--cols {
+    grid-template-columns: 1fr;
+    row-gap: 0rem;
+    justify-content: center;
+    /* justify-items: center; */
+    align-items: center;
+    align-content: center;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box {
+    padding: 4.8rem 4.8rem 0 4.8rem;
+  }
+
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding: 0rem 4.8rem 4.8rem 4.8rem;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box .heading-secondary {
+    padding: 0 12.8rem 3.2rem 12.8rem;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box .cta-text,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text-2 {
+    padding: 0 12.8rem 1.6rem 12.8rem;
+  }
+
+  div[name="sign-up"] .cta-form {
+    padding-right: 0;
+  }
+
+  div[name="sign-up"] .cta-form div input,
+  .btn.btn--form {
+    width: 100%;
+  }
+
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 17.6rem;
+    padding-right: 17.6rem;
+  }
+}
+
+/*814*/
+@media (max-width: 50.875em) {
+  .step-text-box {
+    padding: 3.2rem 0rem 4.8rem 0rem;
+  }
+
+  .pediatric-articles .nav-articles-list li:nth-child(7) {
+    display: none;
+  }
+
+  .vet-box-1 {
+    grid-template-columns: 1fr;
+    padding: 8rem;
+  }
+  .vet-form-box-2 {
+    padding: 0;
+  }
+
+  .section-hero {
+    position: relative;
+  }
+
+  .application-text {
+    padding: 0 1.2rem 3.2rem 0;
+  }
+}
+
+/*740*/
+@media (max-width: 46.25em) {
+  .how-it-work .step-box,
+  .how-it-work .step-box:last-child {
+    padding-right: 5rem;
+    padding-left: 5rem;
+  }
+
+  .hero.grid.grid--1--cols.grid--center-v .pre_animate-blue,
+  .hero.grid.grid--1--cols.grid--center-v .blue-frame,
+  .hero.grid.grid--1--cols.grid--center-v .pre_animate-black,
+  .hero.grid.grid--1--cols.grid--center-v .black-frame,
+  .hero.grid.grid--1--cols.grid--center-v h1 {
+    display: none;
+  }
+
+  .hero-form-finding-doctors.flex {
+    align-self: center;
+    width: 80%;
+  }
+
+  .articles-box {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .articles {
+    /* margin-bottom: 8rem; */
+  }
+
+  .articles-box .medical-articles,
+  .articles-box nav ul {
+    /* justify-content: center; */
+    align-items: center;
+    /* align-content: center; */
+    justify-items: center;
+  }
+
+  .articles-box {
+    /* height: 0; */
+    row-gap: 6.4rem;
+  }
+
+  .articles-box .medical-articles .nav-articles-list li {
+    margin-bottom: 0;
+  }
+
+  /* .articles {
+    height: 85vh;
+  } */
+
+  .nav-articles-list .article-nav-link {
+    font-size: 1.6rem;
+  }
+
+  .application-text {
+    padding: 0 0rem 3.2rem 0;
+  }
+}
+
+/*624*/
+/* @media (max-width: 39em) {
+} */
+
+/*656*/
+@media (max-width: 41em) {
+  .footer-1-col {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-1-col.grid.grid--2--cols .logo-col,
+  .footer-1-col.grid.grid--2--cols .address-col
+  /* .footer-1-col.grid.grid--2--cols .newsleter-col  */ {
+    padding: 0;
+  }
+
+  .grid.grid--footer {
+    /* justify-content: center; */
+    /* align-content: center; */
+    /* justify-items: center; */
+    /* align-items: center; */
+  }
+
+  .footer-1-col {
+    gap: 4.8rem;
+  }
+
+  .cta-form-newsletter.newsleter {
+    /* ΔΕΜ δουλεύει σωστά σε όλους τους Browsers */
+    /* padding: 0.4rem 5.2rem 3.2rem 0; */
+  }
+
+  #newsletter-email {
+    /* width: 35%; */
+  }
+
+  .application-text {
+    /* padding: 0 0rem 3.2rem 0; */
+  }
+
+  .grid--footer .grid--2--cols {
+    margin-bottom: 0;
+    padding-left: 25.6rem;
+  }
+
+  .container .endfooter-line-container {
+    padding-left: 3.2rem;
+    padding-right: 3.2rem;
+  }
+}
+
+/*600*/
+@media (max-width: 37.5em) {
+  .grid--footer .grid--2--cols {
+    padding-left: 22.6rem;
+  }
+}
+
+/*580*/
+@media (max-width: 36.25em) {
+  .hero-form-finding-doctors.flex {
+    grid-template-columns: 1fr;
+    width: 60%;
+  }
+  .project-map-box-2 {
+    display: none;
+  }
+
+  .urged-appointment {
+    grid-template-columns: 1fr;
+  }
+
+  .vet {
+    grid-template-columns: 1fr;
+  }
+
+  .vet-box-1 {
+    padding: 12.8rem;
+  }
+
+  .vet-box-2 {
+    display: none;
+  }
+
+  .vet-text {
+    margin-bottom: 6.4rem;
+  }
+
+  .patient-sign-in-box-1 {
+    display: none;
+  }
+
+  .patient-sign-in {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-application-box-2 {
+    display: none;
+  }
+
+  .mobile-application .container-2 .grid.grid--2--cols {
+    grid-template-columns: 1fr;
+  }
+
+  .grid.grid--footer .grid.grid--2--cols {
+    grid-template-columns: 1fr;
+  }
+
+  .grid.grid--2--cols .logo-col {
+    padding: 0;
+  }
+
+  .grid.grid--footer .grid.grid--2--cols:nth-child(2) .address-col {
+    padding: 0;
+  }
+
+  .address-col {
+    padding: 0rem;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box {
+    padding: 4.8rem 0 0 0;
+  }
+
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 12.8rem;
+    padding-right: 12.8rem;
+  }
+
+  .nav-articles-list .article-nav-link {
+    font-size: 1.6rem;
+  }
+
+  .application-text {
+    padding: 0 1.2rem 3.2rem 0;
+  }
+
+  .grid--footer .grid--2--cols {
+    padding-left: 18.6rem;
+  }
+}
+
+/*512*/
+@media (max-width: 32em) {
+  .cta.grid.grid--2--cols .cta-text-box .heading-secondary,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text-2 {
+    padding-left: 8rem;
+    padding-right: 8rem;
+  }
+
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 8rem;
+    padding-right: 8rem;
+  }
+
+  .footer-flex-column {
+    flex-direction: column;
+  }
+
+  .footer .footer-container-center {
+    /* align-items: center; */
+    /* align-content: center; */
+    justify-content: center;
+    /* justify-items: center; */
+  }
+
+  .footer-container-center.container.last-container {
+    padding-left: 0;
+    padding-right: 0;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+  }
+
+  .footer-flex-column {
+    /* padding-right: 6.4rem; */
+  }
+
+  .grid--footer .grid--2--cols {
+    padding-left: 14.6rem;
+  }
+
+  .container .endfooter-line-container {
+    padding-left: 9.6rem;
+    padding-right: 9.6rem;
+  }
+}
+
+/*434*/
+@media (max-width: 27.125em) {
+  .vet-box-1 {
+    padding: 8rem;
+  }
+
+  .vet-text {
+    margin-bottom: 2.4rem;
+  }
+
+  #newsletter-email {
+    /* width: 100%; */
+  }
+
+  .nav-articles-list .article-nav-link {
+    font-size: 1.4rem;
+  }
+
+  .pcta-container .pcta {
+    padding: 3.2rem 4rem 3.2rem 2.4rem;
+  }
+
+  .project-container .project-texts-box {
+    padding: 3.2rem 4rem 3.2rem 2.4rem;
+  }
+
+  .application-text {
+    padding: 0 3.2rem 3.2rem 0;
+  }
+
+  .application-text {
+    padding: 0 1.2rem 3.2rem 0;
+  }
+
+  .grid--footer .grid--2--cols {
+    padding-left: 12.6rem;
+  }
+
+  .container .endfooter-line-container {
+    padding-left: 3.2rem;
+    padding-right: 3.2rem;
+  }
+}
+
+/*420*/
+@media (max-width: 26.25em) {
+  .grid--footer .grid--2--cols {
+    padding-left: 7.6rem;
+  }
+}
+
+/*391*/
+@media (max-width: 24.4375em) {
+  .articles-box {
+    grid-template-columns: 1fr;
+  }
+
+  /* .cta.grid.grid--2--cols .cta-text-box .heading-secondary,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text-2,
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 6.4rem;
+    padding-right: 6.4rem;
+  } */
+
+  .hero-form-finding-doctors.flex {
+    width: 100%;
+  }
+
+  .pcta-container .pcta {
+    padding: 3.2rem 2rem 3.2rem 2rem;
+  }
+
+  .project-container .project-texts-box {
+    padding: 3.2rem 2rem 3.2rem 2rem;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box .heading-secondary,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text-2,
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+
+  .application-text {
+    padding: 0 0rem 3.2rem 0;
+  }
+
+  .grid--footer .grid--2--cols {
+    padding-left: 8.6rem;
+  }
+}
+
+/*370*/
+@media (max-width: 23.125em) {
+  .vet .vet-box-1 {
+    padding: 8rem 3.2rem 8rem 3.2rem;
+  }
+
+  .how-it-work .step-box,
+  .how-it-work .step-box:last-child {
+    padding-left: 0rem;
+    padding-right: 0rem;
+  }
+
+  .application-text {
+    padding: 0 0rem 3.2rem 0;
+  }
+  .grid--footer .grid--2--cols {
+    padding-left: 6.6rem;
+  }
+}
+
+/*350*/
+@media (max-width: 21.875em) {
+  .grid--footer .grid--2--cols {
+    padding-left: 4.6rem;
+  }
+
+  .container .endfooter-line-container {
+    padding-left: 2.4rem;
+    padding-right: 2.4rem;
+  }
+}
+
+/*300*/
+@media (max-width: 18.75em) {
+  .pcta-container .pcta {
+    padding: 3.2rem 0rem 3.2rem 0rem;
+  }
+
+  .project-container .project-texts-box {
+    padding: 3.2rem 0rem 3.2rem 0rem;
+  }
+
+  .cta.grid.grid--2--cols .cta-text-box .heading-secondary,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text,
+  .cta.grid.grid--2--cols .cta-text-box .cta-text-2,
+  .cta.grid.grid--2--cols div[name="sign-up"] {
+    padding-left: 0rem;
+    padding-right: 0rem;
+  }
+
+  .application-logos {
+    flex-direction: column;
+  }
+
+  .application-text {
+    padding: 0 2rem 3.2rem 0;
+  }
+
+  .container .endfooter-line-container {
+    padding-left: 0rem;
+    padding-right: 0rem;
+  }
+}
+
+/*287*/
+@media (max-width: 17.9375em) {
+  .disapear {
+    display: none;
+  }
+
+  .grid--footer .grid--2--cols {
+    padding-left: 2.6rem;
+  }
+}
+
+/********************************/
+/*FIXING Safari Flexbox gap*/
+/********************************/
+
+.no-flexbox-gap .main-nav-list li:not(:last-child) {
+  margin-right: 4.8rem;
+}
+
+.no-flexbox-gap .list-item:not(:last-child) {
+  margin-bottom: 1.6rem;
+}
+
+.no-flexbox-gap .list-icon:not(:last-child) {
+  margin-right: 1.6rem;
+}
+
+.no-flexbox-gap .delivered-faces {
+  margin-right: 1.6rem;
+}
+
+.no-flexbox-gap .meal-attribute:not(:last-child) {
+  margin-bottom: 2rem;
+}
+
+.no-flexbox-gap .meal-icon {
+  margin-right: 1.6rem;
+}
+
+.no-flexbox-gap .footer-row div:not(:last-child) {
+  margin-right: 6.4rem;
+}
+
+.no-flexbox-gap .social-links li:not(:last-child) {
+  margin-right: 2.4rem;
+}
+
+.no-flexbox-gap .footer-nav li:not(:last-child) {
+  margin-bottom: 2.4rem;
+}
+
+@media (max-width: 75em) {
+  .no-flexbox-gap .main-nav-list li:not(:last-child) {
+    margin-right: 3.2rem;
+  }
+}
+
+@media (max-width: 59em) {
+  .no-flexbox-gap .main-nav-list li:not(:last-child) {
+    margin-right: 0;
+    margin-bottom: 4.8rem;
+  }
+}

@@ -1,0 +1,380 @@
+.my-image-01 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: myimage 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/hero-img-cleaned.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.my-image-02 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: myimage 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/medical-office.jpg");
+
+  /* animation-delay: 12s; */
+
+  background-size: cover;
+  background-position: bottom;
+}
+
+.my-image-03 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: imageAnimation 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-kid.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.my-image-04 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: myimage 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-apoitment.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.my-image-05 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: myimage 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/clinick.jpg");
+
+  background-size: cover;
+  background-position: bottom;
+}
+
+.my-image-06 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  animation: myimage 72s linear infinite 0s;
+
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-discus.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.cover-bottom {
+}
+.cb-slideshow li span {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 110%;
+  height: 115%;
+  padding: 4.8rem 6.4rem 9.6rem 6.4rem;
+
+  border-bottom-left-radius: 200% 43%;
+  border-bottom-right-radius: 200% 43%;
+
+  opacity: 0;
+  -webkit-backface-visibility: hidden;
+  -webkit-animation: imageAnimation 72s linear infinite 0s;
+  -moz-animation: imageAnimation 72s linear infinite 0s;
+  -o-animation: imageAnimation 72s linear infinite 0s;
+  -ms-animation: imageAnimation 72s linear infinite 0s;
+  animation: imageAnimation 72s linear infinite 0s;
+}
+
+/* AYTA ΔΟΥΛΕΥΟΥΝ ΤΑ ΠΑΝΩ ΟΧΙ */
+
+.cb-slideshow .image-01 {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/hero-img-cleaned.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.cb-slideshow .image-02 {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/medical-office.jpg");
+
+  -webkit-animation-delay: 12s;
+  -moz-animation-delay: 12s;
+  -o-animation-delay: 12s;
+  -ms-animation-delay: 12s;
+  animation-delay: 12s;
+
+  background-size: cover;
+  background-position: bottom;
+}
+
+.cb-slideshow .image-03 {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-kid.jpg");
+  -webkit-animation-delay: 24s;
+  -moz-animation-delay: 24s;
+  -o-animation-delay: 24s;
+  -ms-animation-delay: 24s;
+  animation-delay: 24s;
+
+  background-size: cover;
+  background-position: center;
+}
+
+.cb-slideshow .image-04 {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-apoitment.jpg");
+  -webkit-animation-delay: 36s;
+  -moz-animation-delay: 36s;
+  -o-animation-delay: 36s;
+  -ms-animation-delay: 36s;
+  animation-delay: 36s;
+  background-size: cover;
+  background-position: center;
+}
+
+.cb-slideshow .image-05 {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/clinick.jpg");
+  -webkit-animation-delay: 48s;
+  -moz-animation-delay: 48s;
+  -o-animation-delay: 48s;
+  -ms-animation-delay: 48s;
+  animation-delay: 48s;
+
+  background-size: cover;
+  background-position: bottom;
+}
+
+.cb-slideshow .image-06 {
+  background-image:
+    linear-gradient(rgba(37, 19, 19, 0.247), rgba(7, 7, 7, 0.247)),
+    url("../img/doctor-discus.jpg");
+  -webkit-animation-delay: 60s;
+  -moz-animation-delay: 60s;
+  -o-animation-delay: 60s;
+  -ms-animation-delay: 60s;
+  animation-delay: 60s;
+
+  background-size: cover;
+  background-position: center;
+}
+/* Animation for the slideshow images */
+@-webkit-keyframes imageAnimation {
+  0% {
+    opacity: 0;
+    -webkit-animation-timing-function: ease-in;
+  }
+  1% {
+    opacity: 1;
+    -webkit-animation-timing-function: ease-out;
+  }
+  8% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@-moz-keyframes imageAnimation {
+  0% {
+    opacity: 0;
+    -moz-animation-timing-function: ease-in;
+  }
+  1% {
+    opacity: 1;
+    -moz-animation-timing-function: ease-out;
+  }
+  8% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@-o-keyframes imageAnimation {
+  0% {
+    opacity: 1;
+    -o-animation-timing-function: ease-in;
+  }
+  1% {
+    opacity: 1;
+    -o-animation-timing-function: ease-out;
+  }
+  8% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@-ms-keyframes imageAnimation {
+  0% {
+    opacity: 0;
+    -ms-animation-timing-function: ease-in;
+  }
+  1% {
+    opacity: 1;
+    -ms-animation-timing-function: ease-out;
+  }
+  8% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ΑΥΤΟ ΕΙΝΑΙ ΠΟΥ ΔΟΥΛΕΥΕΙ ΤΑ ΑΛΛΑ ΕΙΝΑΙ PRE-FIXES */
+
+@keyframes imageAnimation {
+  0% {
+    opacity: 0;
+    animation-timing-function: ease-in;
+  }
+  1% {
+    opacity: 1;
+    animation-timing-function: ease-out;
+  }
+  8% {
+    opacity: 1;
+  }
+  17% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.no-cssanimations .cb-slideshow li span {
+  opacity: 1;
+}
+
+@media screen and (max-width: 1140px) {
+  .cb-slideshow li div h3 {
+    font-size: 140px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .cb-slideshow li div h3 {
+    font-size: 80px;
+  }
+}

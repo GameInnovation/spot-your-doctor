@@ -1,0 +1,202 @@
+.footer {
+  /* background-color: #0b7285;
+  background-color: #042e55; */
+  background-color: #062f55;
+  padding: 8rem 0 2.4rem 0;
+}
+
+.container {
+  max-width: 120rem;
+}
+
+.container.grid.grid--footer {
+  border-bottom: 0.1px solid #385977;
+  padding: 4.8rem;
+  margin-bottom: 1.6rem;
+}
+
+.logo-col {
+  padding-left: 6.4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.newsleter-col {
+  /* padding-right: 6.4rem; */
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  display: inline-block;
+
+  margin-bottom: 3.2rem;
+  margin-top: 0.1rem;
+}
+
+.logo-footer {
+  height: 4.2rem;
+  filter: brightness(0) invert(1) grayscale(1) brightness(1) contrast(1);
+}
+
+.footer-link {
+  display: inline-block;
+}
+
+.footer-link:link,
+.footer-link:visited {
+  text-decoration: none;
+  font-size: 1.6rem;
+  transition: all 0.3s;
+  color: #b8b8b8;
+}
+
+.footer-link:hover,
+.footer-link:active {
+  color: #e6e6e6;
+}
+
+.terms-link:link,
+.terms-link:visited {
+  color: #385977;
+}
+
+.terms-link:hover,
+.terms-link:active {
+  text-decoration: none;
+  color: #b8b8b8;
+}
+
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 2.4rem;
+}
+
+.social-icon {
+  height: 2.4rem;
+  width: 2.4rem;
+}
+
+.footer-heading {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 4rem;
+}
+
+.contacts {
+  font-style: normal;
+  font-size: 1.6rem;
+  line-height: 1.6;
+}
+
+.address {
+  margin-bottom: 1.6rem;
+}
+
+.footer-heading {
+  margin-bottom: 3.2rem;
+  color: #b8b8b8;
+}
+
+.address {
+  color: #b8b8b8;
+}
+
+.cta-form-newsletter {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 1.2rem;
+  /* padding: 0.4rem 6.4rem 6.4rem 0rem; */
+}
+
+.cta-form-newsletter label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.cta-form-newsletter input {
+  padding: 0.8rem;
+  font-size: 1.6rem;
+  font-family: inherit;
+  color: inherit;
+  border: none;
+  background-color: #fdf2e9;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.cta-form-newsletter input::placeholder {
+  color: #aaa;
+}
+
+.cta-form-newsletter *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(253, 242, 233, 0.5);
+}
+
+.last-container {
+  display: flex;
+  gap: 30px;
+  justify-content: flex-end;
+}
+
+.ios,
+.androind-app {
+  margin-bottom: 0rem;
+}
+
+.grid--footer .grid--2--cols {
+  margin-bottom: 0;
+  /* padding-left: 9.6rem; */
+}
+
+.flex--footer {
+  column-gap: 3.6rem;
+}
+
+.terms {
+  padding-right: 6.4rem;
+}
+
+.hr-footer {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-bottom: 1px solid #385977;
+  margin-bottom: 1.2rem;
+}
+
+.endfooter-line-container {
+  padding: 0 6.4rem 0 6.4rem;
+  padding-right: 12.8rem;
+  margin-top: 3.2rem;
+}
+
+.privacy-policy:link,
+.privacy-policy:visited {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.container.last-container {
+  padding-right: 16rem;
+}
+
+/*Με αυτό εδώ κάνει focus μόνο την εικόνα img και όχι ολόκληρο το Linkl*/
+.logo-col {
+  display: inline-block;
+}
+
+.logo-col *:focus {
+  outline: none;
+  /* box-shadow: 0 0 0 0.8rem rgba(204, 0, 0, 0.541); */
+  box-shadow: 0 0 0 0.8rem rgba(230, 230, 230, 0.522);
+}
+
+.container .endfooter-line-container {
+  margin-top: 6.4rem;
+}

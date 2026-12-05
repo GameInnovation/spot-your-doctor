@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="description"
+      content="Spot your doctor is a service that helping people to find a doctor, near them, very easy. People can find deferend kinds of docotrs, they can review a doctor and also they can read other customer reviews." />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="img/medicallogo-resized.png">
+
+    <!-- Apple -->
+    <link rel="apple-touch-icon" href="img/apple-touched-icon 180.png">
+    <!-- Androind -->
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <!-- ANIMATE -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- ANIMATE -->
+    <link id="aos" class="aos" href="https://cdn.rawgit.com/michalsnik/aos/2.1.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;900&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/plates-animation.css">
+    <link rel="stylesheet" href="css/doctor_cta.css">
+    <link rel="stylesheet" href="css/patient-sign-in.css">
+    <link rel="stylesheet" href="css/urged-appointment.css">
+    <link rel="stylesheet" href="css/mobile-application.css">
+    <link rel="stylesheet" href="css/vet.css">
+    <link rel="stylesheet" href="css/articles.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/articles_and_bellow.css">
+    <link rel="stylesheet" href="css/queries.css">
+    <link rel="stylesheet" href="css/slide-show.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <!-- Animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+    <script defer src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"></script>
+
+    <script defer src="js/script.js"></script>
+    <script defer src="js/animation-scripting.js"></script>
+
+    <script src="https://cdn.rawgit.com/michalsnik/aos/2.1.1/dist/aos.js"></script>
+
+    <title>Find your doctor</title>
+  </head>
+
+  <body>
+
+    <header class="header">
+      <a href="#">
+
+        <img class="logo" src="img/LOGO WHITE.PNG" alt="Medical logo" />
+
+      </a>
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link nav-join" href="#patient-register">Join</a></li>
+          <li><a class="main-nav-link nav-login" href="#">Log in</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+
+    </header>
+
+    <main>
+
+      <section class="section-hero">
+        <div class="back-photo female-doctor-smilling">
+
+          <ul class="cb-slideshow">
+
+            <li>
+              <span class="image-01"></span>
+              <span class="image-02"></span>
+              <span class="image-03"></span>
+              <span class="image-04"></span>
+              <span class="image-05"></span>
+              <span class="image-06"></span>
+            </li>
+
+          </ul>
+
+          <div class="hero grid grid--1--cols grid--center-v">
+
+            <div class="pre_animate-blue">
+            </div>
+            <div class="blue-frame "></div>
+
+            <h1 class="heading-primary animate__animated animate__fadeInDown opacity_0 ">
+
+            </h1>
+
+            <div class="pre_animate-black "></div>
+            <div class="black-frame "></div>
+
+            <div class="hero-text-box flex ">
+
+              <form class="hero-form-finding-doctors flex" action="#">
+
+                <div class="choose-specialty">
+
+                  <select name="" id="Choose-a-Specialty" required>
+
+                    <option value="" selected>
+                      Select Specialty
+                    </option>
+                    <option value="cardiologist">Cardiologist</option>
+                    <option value="ophthalmologist">Ophthalmologist</option>
+                    <option value="pulmonologist">Pulmonologist</option>
+                    <option value="pathologist">Pathologist</option>
+                    <option value="dentist">Dentist</option>
+                  </select>
+                </div>
+
+                <div class="choose-insurance">
+
+                  <select name="" id="Insurance" required>
+                    <option value="">Choose your Insurance</option>
+                    <option value="Eoppy">EOPYY</option>
+                    <option value="Private">Private Insurance</option>
+                    <option value="No-Insurance">No insurance</option>
+                  </select>
+                </div>
+
+                <div class="choose-city">
+
+                  <select name="" id="City" required>
+                    <option value="">Choose City</option>
+                    <option value="Athens">Athens</option>
+                    <option value="Thessaloniki">Thessaloniki</option>
+                  </select>
+
+                </div>
+
+                <div class="input-TK flex">
+                  <input required id="T.K" type="text" placeholder="T.K" name="T.K">
+
+                  <button class="btn btn-form">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                      stroke="currentColor" class="search-icon">
+                      <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                    </svg>
+
+                  </button>
+                </div>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="dot container">
+
+          <div class="dots">
+            <div class="active-dot "></div>
+            <div class="active-dot "></div>
+            <div class="active-dot "></div>
+            <div class="active-dot "></div>
+            <div class="active-dot "></div>
+            <div class="active-dot "></div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="section-how ">
+
+        <div class="cover-top-box"></div>
+
+        <div class="container ">
+
+          <div class="flex flex-center">
+            <span class="subheading z-index-max">Find your therapist</span>
+          </div>
+
+          <!-- το h2 δεν κλιρονομεί το z-index -->
+          <h2 class="heading-secondary z-index-max flex flex-center ">
+            <span class="z-index-max">JUST 3 STEPS</span>
+          </h2>
+
+        </div>
+
+        <div class="how-it-work container grid grid--3--cols grid--center-v">
+
+          <div class="step-box flex flex-column">
+            <div class="step-img-box">
+
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="step-icon-search animate__faster ">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M15.75 15.75l-2.489-2.489m0 0a3.375 3.375 0 10-4.773-4.773 3.375 3.375 0 004.774 4.774zM21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+
+            </div>
+            <div class="hr"></div>
+
+            <div class="step-text-box flex flex-column flex-center">
+              <p class="step-title">Easy search</p>
+              <p class="step-text">Our application will spot many doctors for you.</p>
+
+            </div>
+          </div>
+
+          <div class="step-box flex flex-column">
+            <div class="step-img-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="step-icon-reviews animate__fast">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0118 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3l1.5 1.5 3-3.75" />
+              </svg>
+
+            </div>
+            <div class="hr"></div>
+
+            <div class="step-text-box flex flex-column flex-center">
+              <p class="step-title">Read reviews</p>
+              <p class="step-text">See other patient rates and read their reviews.</p>
+
+            </div>
+          </div>
+
+          <div class="step-box flex flex-column">
+            <div class="step-img-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="step-icon-appoitment animate__slow">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-9-6h.008v.008H12v-.008zM12 15h.008v.008H12V15zm0 2.25h.008v.008H12v-.008zM9.75 15h.008v.008H9.75V15zm0 2.25h.008v.008H9.75v-.008zM7.5 15h.008v.008H7.5V15zm0 2.25h.008v.008H7.5v-.008zm6.75-4.5h.008v.008h-.008v-.008zm0 2.25h.008v.008h-.008V15zm0 2.25h.008v.008h-.008v-.008zm2.25-4.5h.008v.008H16.5v-.008zm0 2.25h.008v.008H16.5V15z" />
+              </svg>
+
+            </div>
+            <div class="hr"></div>
+
+            <div class="third-step step-text-box flex flex-column flex-center">
+              <p class="step-title">Book <span class="disapear">an</span> appointment</p>
+              <p class="step-text">Schedule your appointment online, <span class="disapear">totally</span> free.</p>
+
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="patient-sign-in" id="patient-register">
+
+        <div class="patient-sign-in-box-2">
+
+          <div class="pcta-container">
+
+            <div class="pcta" name="sign-up">
+
+              <h2 class="heading-patient">
+                Create your account
+              </h2>
+              <p class="patient-text">
+                Create your free account and join us.
+                If you need to rate or write reviews for each doctor you visit, you will need a free account for that.
+
+              </p>
+
+              <form class="patient-cta-form" name="sign-up" netlify>
+
+                <div class="patient-email">
+                  <input required id="patient-email" type="email" placeholder="Email address" name="email">
+                </div>
+
+                <button class="create-account-btn">Sign up</button>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+        <div class="patient-sign-in-box-1  animate__fadeInRight">
+
+          <figure class="patient-sign-in-img-box-1 animate__animated animate__slideInLef">
+
+          </figure>
+
+          <figure data-aos-duration="3000" data-aos="fade-left"
+            class="patient-sign-in-img-box-3 animate__animated animate__slideInRigh">
+
+          </figure>
+
+          <figure data-aos-duration="3000" class="patient-sign-in-img-box-4 animate__animated animate__slideInLef">
+
+          </figure>
+          <figure data-aos-duration="3000" data-aos="fade-left"
+            class="patient-sign-in-img-box-2 animate__animated animate__slideInRigh">
+
+          </figure>
+
+          <div class="central-icon doctor ">
+
+            <p data-aos-duration="3000" data-aos="fade-left"
+              class="central-icon-text animate__animated animate__slideInRigh"> Doctors Dentists
+            </p>
+            <p data-aos-duration="3000" data-aos="fade-left"
+              class="central-icon-text t2 margin-left animate__animated animate__slideInRigh ">
+              Clinics
+              Vets </p>
+            <p data-aos-duration="3000" data-aos="fade-left"
+              class="central-icon-text animate__animated animate__slideInRigh"> <span class="">All
+                in one place</span>
+            </p>
+
+          </div>
+        </div>
+
+      </section>
+
+      <section class="urged-appointment">
+
+        <div class="project-map-box-2">
+
+          <div class="central-icon-doctor-phones">
+
+            <p data-aos-duration="3000" data-aos="fade-right"
+              class="central-icon-text-phones animate__animated animate__slideInLef"> Our Doctors
+            </p>
+            <p data-aos-duration="3000" data-aos="fade-right"
+              class="central-icon-text-phones t2  animate__animated animate__slideInLef">
+              Will Respond</p>
+            <p data-aos-duration="3000" data-aos="fade-right"
+              class="central-icon-text-phones margin-left-phones margin-left-phones animate__animated animate__slideInLeft">
+              <span class="">To
+                you</span>
+            </p>
+
+          </div>
+
+          <figure data-aos-duration="3000" data-aos="fade-right"
+            class="project-map-img-box-1 animate__animated animate__slideInLef">
+          </figure>
+
+          <figure class="project-map-img-box-2 animate__animated animate__slideInLef animate__slow">
+          </figure>
+
+          <figure data-aos-duration="3000" data-aos="fade-right"
+            class="project-map-img-boχ-3 animate__animated animate__slideInLef">
+          </figure>
+
+          <figure class="project-map-img-box-4 animate__animated animate__slideInLef animate__slow">
+          </figure>
+
+        </div>
+
+        <div class="project-map-box-1">
+
+          <div class="project-container ">
+
+            <div class="project-texts-box">
+
+              <h3 class="project-tertiary-text urgent-header">
+                Urgent appointment
+              </h3>
+
+              <p class="project-text fst-text">
+                If you need an urgent appointment, some doctors may accept it. You can see in the doctors profile
+                who have the
+                <B>"accept urgent"</B> option enabled, and request for an urgent appointment. Physicians may enable or
+                disable
+                this option.
+              </p>
+              <p class="project-text ">Select Doctors Specialty, Area and write your postal code in the field, to see
+                all
+                doctor profiles with urged enabled at this time.</p>
+
+              <form class="project-cta-form">
+
+                <select class="urged-specialty" name="urged-Specialty" id="Choose-an-urged-Specialty" required>
+
+                  <option value="" selected>
+                    Select Specialty
+                  </option>
+
+                  <option value="cardiologist">cardiologist</option>
+                  <option value="ophthalmologist">ophthalmologist</option>
+                  <option value="pulmonologist">pulmonologist</option>
+                  <option value="pathologist">pathologist</option>
+
+                </select>
+
+                <div class="urgend-area-box">
+
+                  <select class="urged-area" name="urged-Area" id="Choose-an-urged-Area" required>
+
+                    <option value="" selected>
+                      Select Area
+                    </option>
+
+                    <option value="Athens">Athens</option>
+                    <option value="Thessaloniki">Thessaloniki</option>
+                    <option value="Volos">Volos</option>
+                    <option value="Larissa">Larissa</option>
+
+                  </select>
+
+                  <input id="Postal-Code" type="text" placeholder="Postal Code" name="postal-code" required>
+
+                </div>
+
+                <button class="urgent-appointment-btn">Urged Appointment</button>
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="vet">
+
+        <div class="vet-box-2">
+
+          <div class="vet-text-box-2">
+            <p class="vet-header">
+              Are you looking for vet?
+            </p>
+            <p class="vet-tertiary-text">
+              You can use our service to find, review and rate veterinarians. Find the right vet for your four-legged
+              friend, with the same simple process.
+            </p>
+            <p class="vet-tertiary-text">
+              Some veterinarians state a specialty. If you need a veterinarian of a specific specialty, fill in the
+              field with the
+              specialty (optional).
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="vet-box-1">
+          <div class="vet-text-box-1">
+            <p class="vet-text">
+              Not only your health, but also your pet's health is our focus.
+              Find the right vet for your four-legged friend.
+            </p>
+          </div>
+          <div class="vet-form-box-2">
+
+            <form class="vet-form" name="find-vet" netlify>
+
+              <div class="vet-area">
+
+                <select name="" id="Choose-a-vet-Area" required>
+
+                  <option value="" selected>
+                    Select Area
+                  </option>
+
+                  <option value="cardiologist">Athens</option>
+                  <option value="ophthalmologist">Thessaloniki</option>
+                  <option value="pulmonologist">Volos</option>
+                  <option value="pathologist">Larissa</option>
+
+                </select>
+              </div>
+
+              <div class="vet-Specialty">
+                <select name="" id="Choose-a-vet-Specialty">
+
+                  <option value="" selected>
+                    Select Specialty (Optional)
+                  </option>
+
+                  <option value="ophthalmologist">Ophthalmologist</option>
+
+                  <option value="pathologist">Οrthopedist</option>
+                  <option value="dentist">Dentist</option>
+
+                </select>
+              </div>
+
+              <button class="find-vet-btn">Find Vet</button>
+            </form>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="mobile-application">
+        <div class="container-2">
+
+          <div class="grid grid--2--cols ">
+
+            <div class="mobile-application-box-1">
+
+              <h2 class="heading-secondary heading-application">
+                Download our application for Androind and iOS.
+              </h2>
+              <p class="application-text">
+                Our application on your device. Doctor profiles, locations, reviews everithing you need in order to find
+                what you need, is now on your mobile phone.
+              </p>
+
+              <div class="application-logos">
+
+                <a href="#" class="application-logo">
+                  <img class="logo-playstore " src="img/playstore.png" alt="playstore logo" />
+                </a>
+                <a href="#" class="application-logo">
+                  <img class="logo-playstore " src="img/appstore.png" alt="applestore logo" />
+                </a>
+              </div>
+
+            </div>
+
+            <div class="mobile-application-box-2">
+              <img class="girl-photo-mobile" src="img/mobile-girl.png"
+                alt="A girl siting and staring at a mobile with logo spot your doctor" />
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="articles">
+
+        <div class="articles-container">
+
+          <h2 class="articles-heading-secontary">Articles</h2>
+
+          <div class="articles-box">
+
+            <nav class="medical-articles">
+
+              <ul class="nav-articles-list">
+
+                <li> <a href="#" class="article-nav-link">Pathology</a></li>
+                <li> <a href="#" class="article-nav-link">Dermatology</a></li>
+                <li> <a href="#" class="article-nav-link">Ophthalmology</a></li>
+                <li> <a href="#" class="article-nav-link">orthopedics</a></li>
+                <li> <a href="#" class="article-nav-link">cardiology</a></li>
+                <li> <a href="#" class="article-nav-link">gynecology</a></li>
+                <li> <a href="#" class="article-nav-link">hematology</a></li>
+                <li> <a href="#" class="article-nav-link">neurology</a></li>
+                <li> <a href="#" class="article-nav-link">psychology</a></li>
+                <li> <a href="#" class="article-nav-link">otolaryngology</a></li>
+
+              </ul>
+
+            </nav>
+
+            <nav class="dentist-articles">
+
+              <ul class="nav-articles-list">
+
+                <li> <a href="#" class="article-nav-link">Cosmetic Dentistry</a></li>
+                <li> <a href="#" class="article-nav-link">jaw surgery</a></li>
+                <li> <a href="#" class="article-nav-link">Dentistry</a></li>
+                <li> <a href="#" class="article-nav-link">plastic surgery</a></li>
+
+              </ul>
+
+            </nav>
+
+            <nav class="pediatric-articles">
+
+              <ul class="nav-articles-list">
+
+                <li> <a href="#" class="article-nav-link">pediatric dentistry</a></li>
+
+                <li> <a href="#" class="article-nav-link">child psychology</a></li>
+                <li> <a href="#" class="article-nav-link">pediatric cardiology</a></li>
+                <li> <a href="#" class="article-nav-link">pediatric pulmonology</a></li>
+                <li> <a href="#" class="article-nav-link">pediatric orthopaedics</a></li>
+                <li> <a href="#" class="article-nav-link">pediatric surgery</a></li>
+                <li> <a href="#" class="article-nav-link">pediatric otolaryngology</a></li>
+
+              </ul>
+
+            </nav>
+
+            <nav class="vet-articles">
+
+              <ul class="nav-articles-list">
+
+                <li> <a href="#" class="article-nav-link">vet dentistry</a></li>
+                <li> <a href="#" class="article-nav-link">Vet Orthopaedics</a></li>
+                <li> <a href="#" class="article-nav-link">Animal welfare</a></li>
+                <li> <a href="#" class="article-nav-link">Vet Dermatology</a></li>
+
+              </ul>
+
+            </nav>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="section-doctor-cta" id="cta">
+
+        <div class="container">
+          <div class="cta grid grid--2--cols">
+            <div class="cta-text-box">
+              <h2 class="heading-secondary">Are you a Doctor? Register with us!</h2>
+              <p class="cta-text ">
+                Create your account today, free for 6 months. Create your profile and let your patients see it. Your
+                patients will be able to book an appointment with you, contact you and of course they will be able to
+                see your location on
+                the map.
+              </p>
+              <p class="cta-text-2">On the other hand, you will be able to reschedule or cancel the appointment
+                requested
+                by the
+                patient in consultation
+                with the patient.</p>
+
+            </div>
+            <div name="sign-up">
+              <form class="cta-form" name="sign-up" netlify>
+                <div>
+
+                  <input id="doctor-first-name" type="text" placeholder="First Name" name="first-name" required>
+                </div>
+                <div>
+
+                  <input id="Doctor-Last-name" type="text" placeholder="Last Name" name="Last-name" required>
+                </div>
+                <div>
+
+                  <input required id="doctor-email" type="email" placeholder="Email address" name="email">
+                </div>
+                <div>
+
+                  <input required id="Specialty" type="Specialty" placeholder="what specialty doctor are you"
+                    name="Specialty">
+                </div>
+                <div class="city-area">
+                  <input required id="City-Area" type="Area" placeholder="what is your city (Area)" name="City-Area">
+                </div>
+
+                <button class="btn btn--form">Complete Registration</button>
+
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+
+      <div class="container ">
+
+        <div class=" grid grid--footer">
+
+          <div class="footer-1-col grid grid--2--cols">
+            <div class="logo-col">
+
+              <a href="#" class="footer-logo">
+                <img class="logo-footer" src="img/LOGO WHITE.PNG" alt="Medical logo" />
+              </a>
+
+              <ul class="social-links">
+                <li>
+                  <a class="footer-link" href="#">
+                    <ion-icon class="social-icon" name="logo-instagram"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a class="footer-link" href="#">
+                    <ion-icon class="social-icon" name="logo-facebook"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a class="footer-link" href="#">
+                    <ion-icon class="social-icon" name="logo-twitter"></ion-icon>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="address-col">
+              <p class="footer-heading">Contact us</p>
+              <address class="contacts">
+                <p class="address">
+                  Nikopoleos 24 Kalamaria, 2nd Floor, <br> Thessaloniki, T.K 57420
+                </p>
+                <p>
+                  <a class="footer-link" href="tel:415-201-6370">415-201-6370</a><br />
+                  <a class="footer-link" href="mailto:hello@omnifood.com">support@spotyourdoctor.com</a>
+                </p>
+              </address>
+            </div>
+          </div>
+
+          <div class="footer-1-col grid grid--2--cols">
+            <div class="address-col">
+
+              <p class="footer-heading">Our Aplications</p>
+              <address class="contacts">
+
+                <a href="#" class="footer-link">
+                  iOs app
+                </a>
+              </address>
+              <address class="contacts">
+                <a href="#" class="footer-link">
+                  Android app
+                </a>
+              </address>
+            </div>
+
+            <div class="newsleter-col">
+              <p class="footer-heading newsleter">
+                Newsletter
+              </p>
+
+              <p class="address contacts newsleter">
+                subscribe to our newsletter
+              </p>
+              <div name="sign-up">
+                <form class="cta-form-newsletter newsleter" name="sign-up" netlify>
+
+                  <div>
+                    <input required id="newsletter-email" type="email" placeholder="Email address" name="email">
+                  </div>
+
+                </form>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="endfooter-line-container">
+          <div class="hr-footer"></div>
+        </div>
+      </div>
+
+      <div class="footer-container-center container last-container">
+        <div class="footer-flex-column flex flex--footer">
+
+          <a href="#" class="footer-link terms-link address contacts privacy-policy">
+
+            Privacy policy
+          </a>
+
+          <a href="#" class="footer-link terms-link address contacts privacy-policy ">
+
+            Terms and Conditions
+          </a>
+
+        </div>
+      </div>
+
+    </footer>
+
+  </body>
+
+</html>

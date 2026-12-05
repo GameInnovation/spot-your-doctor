@@ -1,0 +1,97 @@
+.mobile-application {
+  /* max-width: 2400rem; */
+  /* background-color: #087f5b;
+  background-color: #dbaaaa;
+  background-color: #2980b9;
+  background-color: #e6eed4;
+  background-color: #fab005;
+  background-color: #1f74ad;
+  background-color: rgba(238, 190, 80, 255);
+  background-color: #eebe50; */
+  background-color: #a5c3cb;
+  /* height: 50rem; */
+  /* height: 50rem; */
+  padding: 4.8rem 3.2rem 4.8rem 3.2rem;
+  /* padding: 0 3.2rem; */
+  margin: 0 auto;
+}
+
+.container-2 {
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+
+.mobile-application-box-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.application-logos {
+  width: 100%;
+  display: flex;
+  /* align-content: center; */
+  align-content: flex-start;
+  justify-content: flex-start;
+  gap: 2.4rem;
+
+  /* padding-right: 12.8rem; */
+}
+
+.application-logo:link,
+.application-logo:visited {
+  display: inline-block;
+  text-decoration: none;
+  /* margin-bottom: 3.2rem; */
+  /* margin-top: 0.1rem; */
+}
+
+.logo-playstore {
+  height: 4.2rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.heading-application {
+  /* padding-right: 6.4rem; */
+}
+
+.application-text {
+  color: #121212;
+  line-height: 24px;
+  text-align: left;
+  padding: 0rem 12.8rem 3.2rem 0rem;
+  font-size: 1.8rem;
+  line-height: 24px;
+}
+
+.step-number-1,
+.step-number-2,
+.step-number-3 {
+  height: 56%;
+  width: 32%;
+  background-color: #a5c3cb;
+  border-radius: 50%;
+  z-index: 1;
+  color: #313a3d;
+}
+
+.hr-line-vertigal {
+  width: 1rem;
+  height: 20rem;
+  display: block;
+  border: 0;
+  border-bottom: 4px solid #eebe50;
+  padding: 0;
+}
+
+.mobile-application-box-2 {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+.girl-photo-mobile {
+  max-width: 100%;
+}

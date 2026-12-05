@@ -1,0 +1,189 @@
+.vet {
+  display: grid;
+  grid-template-columns: 40fr 60fr;
+  /* height: 55rem; */
+  /* height: 100vh; */
+}
+
+.vet-box-2 {
+  background-color: #4dabf7;
+  background-color: #868e96;
+  background-color: #e9ecef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12.8rem 4.8rem 12.8rem 4.8rem;
+
+  /* ΜΕ ΕΡΩΤΗΜΑ ΓΙΑ 12,8 */
+  padding-top: 15.2rem;
+  padding-bottom: 15.2rem;
+}
+
+.vet-box-1 {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  padding-left: 4.8rem;
+
+  padding-top: 15.2rem;
+  padding-bottom: 15.2rem;
+
+  width: 100%;
+  height: 100%;
+  /* max-height: 100vh; */
+  background-image:
+    linear-gradient(to right, rgba(7, 7, 7, 0.76), rgba(7, 7, 7, 0.062)),
+    url("../img/vet.jpg");
+  background-size: cover;
+  background-position: top;
+  overflow: hidden;
+}
+
+.vet-text-box-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.vet-header {
+  margin-bottom: 3.2rem;
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 3.2rem;
+  margin-top: 0.5rem;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -0.5px;
+}
+
+.vet-tertiary-text {
+  color: #121212;
+  line-height: 24px;
+  text-align: left;
+
+  font-size: 1.8rem;
+  line-height: 24px;
+  max-width: 40rem;
+}
+
+.vet-text-box-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vet-text {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+
+  font-weight: 900;
+  font-size: 4.4rem;
+  font-size: 3.6rem;
+  color: #e7e5e5;
+  line-height: 1.2;
+}
+
+.vet-form-box-2 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 12.8rem 0 12.8rem;
+}
+
+.vet-form {
+  width: 90%;
+}
+
+.vet-area {
+  border-radius: 2px;
+  margin-bottom: 2.4rem;
+  outline: none;
+  /* box-shadow: 0 0 0 0.8rem rgba(230, 230, 230, 0.522); */
+  /* box-shadow: 0 0 0 0.8rem rgba(255, 224, 102, 0.506); */
+}
+
+.vet-Specialty {
+  border-radius: 2px;
+  outline: none;
+  /* box-shadow: 0 0 0 0.8rem rgba(230, 230, 230, 0.522); */
+  /* box-shadow: 0 0 0 0.8rem rgba(255, 224, 102, 0.506); */
+}
+
+.vet-form select {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  color: inherit;
+
+  border: none;
+
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.find-vet-btn,
+.find-vet-btn:link,
+.find-vet-btn:visited {
+  width: 40%;
+  margin-top: 3.2rem;
+  padding: 1.6rem;
+
+  display: inline-block;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-radius: 2px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s;
+
+  /* background-color: #e6e600; */
+  background-color: #ffd43b;
+  align-self: end;
+  /* width: 4.8rem; */
+  /* height: 4.8rem; */
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.find-vet-btn:hover,
+.find-vet-btn:active {
+  color: #e9ecef;
+  background-color: #e51846;
+}
+
+.vet-form *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(230, 230, 230, 0.522);
+  /* box-shadow: 0 0 0 0.8rem rgba(255, 224, 102, 0.506); */
+}
+
+/*BTN VET*/
+
+.btn {
+  /* display: inline-block;
+  text-decoration: none;
+  font-size: rem;
+  font-weight: 600;
+  border-radius: 1px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s;
+} */
+
+  /* THIS IS BTN FOR HERO */
+}
+
+.btn-form {
+  background-color: #e6e600;
+  align-self: end;
+  width: 4.8rem;
+  height: 4.8rem;
+}
+
+.btn-form:hover {
+  background-color: #b8b800;
+}
