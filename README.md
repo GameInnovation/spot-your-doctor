@@ -12,7 +12,7 @@ In 2026, I restored the project for my portfolio, using AI-generated replacement
 
 ## Live Demo
 
-[Visit Spot Your Doctor](https://gameinnovation.github.io/spot-your-doctor/)
+[Visit Spot Your Doctor](https://eleftherios-maroulis.github.io/spot-your-doctor/)
 
 ## Overview
 
